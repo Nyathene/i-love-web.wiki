@@ -1,0 +1,22 @@
+# Welcome to the i-love-web wiki!
+Vandaag hebben wij geleerd hoe breakdown schetsen/wireframes gemaakt worden, en samen in groepjes Wireframes gemaakt van de HVA homepagina.
+Ik heb de volgende HTML tags leren kennen:
+* <article>
+* <nav>
+* <figure>
+* <figcaption>
+* <section>
+Ik heb de breakdown van mijn visitekaartje gemaakt, en ben begonnen met dat van mijn I Love Web webpagina.
+
+
+~~3~~ 5 Studievragen:
+Wat is het nut van een breakdown schets?
+Waar moet je op letten als je een breakdown schets maakt?
+Wat maakt een goede studievraag?
+Hoe kun je de I Love Web pagina het beste indelen?
+Hoe zorg ik ervoor dat ik niet vergeet de pagina te updaten?
+
+
+Wat ik nog wil leren:
+Waarom het mij niet lukte om de foto in de voorbeeldvisitekaart naar links te alignen
+Tot hoe laat de lessen zijn
